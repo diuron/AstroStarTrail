@@ -25,6 +25,7 @@ Found a problem? Please open an [issue](https://github.com/diuron/AstroStarTrail
 
 ## About
 
-I'm a hobby astrophotographer, not a programmer. I built this with the help of AI and tested it on my own photos. Please keep backups of your originals.
+I'm a hobby astrophotographer, not a programmer. I built this with the help of AI and tested it on sample photos by Nightscape Images.. Please keep backups of your originals.
+
 
 See also: [AstroMilkyWayStack](https://github.com/diuron/AstroMilkyWayStack)
