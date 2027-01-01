@@ -1,6 +1,9 @@
 # AstroStarTrail
 
 Star trail stacking tool for Windows. It takes you from RAW files to a finished star trail image.
+## [⬇ Download AstroStarTrail for Windows](https://github.com/diuron/AstroStarTrail/releases/latest/download/AstroStarTrail.zip)
+
+Please use this link, not the green "Code" button. That button does not include the program.
 
 ## Features
 
